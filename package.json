@@ -52,6 +52,6 @@
     "pino": "^5.12.6",
     "pino-pretty": "^2.6.1",
     "raptor-journey-planner": "^2.3.1",
-    "unzipper": "^0.9.15"
+    "unzipper": "^0.12.4"
   }
 }
